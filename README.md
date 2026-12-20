@@ -37,7 +37,7 @@ Total: **2,550** lines of code across **27** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 12,339 · **Forks**: 1,362 · **Open issues**: 95 · **Contributors**: 10
+- **Stars**: 12,349 · **Forks**: 1,363 · **Open issues**: 95 · **Contributors**: 10
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **2,550** lines of code across **27** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-20 | 0 | 0 | 2 | 1 | 6 | 0 |
-| 90d | 2026-09-20 | 1 | 0 | 4 | 2 | 9 | 3 |
-| last180d | 2026-06-22 | 1 | 0 | 5 | 2 | 11 | 3 |
-| 360d | 2025-12-24 | 1 | 0 | 22 | 4 | 23 | 3 |
-| last720d | 2024-12-29 | 6 | 10 | 35 | 39 | 56 | 64 |
+| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-21 | 0 | 0 | 2 | 1 | 6 | 0 |
+| 90d | 2026-09-21 | 1 | 0 | 4 | 2 | 9 | 3 |
+| last180d | 2026-06-23 | 1 | 0 | 5 | 2 | 11 | 3 |
+| 360d | 2025-12-25 | 1 | 0 | 22 | 4 | 23 | 3 |
+| last720d | 2024-12-30 | 6 | 10 | 35 | 39 | 56 | 64 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for GhidraMCP lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:33:06Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:23:58Z._
